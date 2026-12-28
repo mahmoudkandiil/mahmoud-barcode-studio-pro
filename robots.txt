@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/sitemap.xml
