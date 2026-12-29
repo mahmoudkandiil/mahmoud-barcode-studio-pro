@@ -20,7 +20,7 @@
   <meta property="og:title" content="Mahmoud Barcode Studio PRO v16.3 — نظام طباعة الباركود والملصقات الحرارية الرسمي" />
   <meta property="og:description" content="شراء مباشر لمرة واحدة مدى الحياة على Microsoft Store لويندوز 10 و 11 (.NET 10) بدون اشتراكات — باركود، QR، ملصقات ملاحظات حرة، 27 دولة وضريبة تلقائية، وضع ليلي، وبوابة طباعة من الجوال عربي/إنجليزي." />
   <meta property="og:url" content="https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/" />
-  <meta property="og:image" content="https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=16" />
+  <meta property="og:image" content="https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=163" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
   <meta property="og:locale" content="ar_SA" />
@@ -30,7 +30,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mahmoud Barcode Studio PRO v16.3 — Official Microsoft Store Lifetime App" />
   <meta name="twitter:description" content="One-time lifetime purchase on Microsoft Store (no subscriptions) for Windows 10/11 — thermal barcodes, QR, Free Note Stickers, 27 countries auto-VAT, Dark Mode & bilingual AR/EN Mobile Wi-Fi Printing." />
-  <meta name="twitter:image" content="https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=16" />
+  <meta name="twitter:image" content="https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=163" />
 
   <!-- Google Structured Data (SoftwareApplication) -->
   <script type="application/ld+json">
@@ -53,10 +53,12 @@
     "url": "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/",
     "installUrl": "https://apps.microsoft.com/detail/9PBDC1PXR9ZT",
     "screenshot": [
-      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=16",
-      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-darkmode.jpg?v=16",
-      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-note.jpg?v=16",
-      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-network.jpg?v=16"
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-designer.jpg?v=163",
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-mobile-portal.jpg?v=163",
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-network-dual.jpg?v=163",
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-batch.jpg?v=163",
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-darkmode.jpg?v=163",
+      "https://mahmoudkandiil.github.io/mahmoud-barcode-studio-pro/assets/screen-note.jpg?v=163"
     ],
     "description": "Official Microsoft Store Windows 10/11 (.NET 10 LTS) desktop app — one-time lifetime license with no subscriptions. Thermal barcode labels, QR codes, free note stickers, 27 countries auto-currency & VAT, Dark Mode, LAN USB printer sharing, and bilingual AR/EN Mobile Wi-Fi printing.",
     "author": {
@@ -996,6 +998,72 @@
       background: #fee2e2;
     }
 
+    .net-visual-frame {
+      margin-bottom: 26px;
+    }
+
+    .dual-mode-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 24px;
+    }
+
+    .dual-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .dual-card.browser-mode {
+      border-color: #7dd3fc;
+      background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 34%);
+    }
+
+    .dual-card.pro-mode {
+      border-color: #6ee7b7;
+      background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 34%);
+    }
+
+    .dual-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .dual-card.browser-mode .dual-badge {
+      background: #e0f2fe;
+      color: var(--sky-ink);
+    }
+
+    .dual-card.pro-mode .dual-badge {
+      background: #d1fae5;
+      color: var(--emerald-ink);
+    }
+
+    .dual-card h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .dual-card > p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+    }
+
     .mobile-v16-box {
       margin-top: 28px;
       background: var(--surface);
@@ -1385,7 +1453,8 @@
       .gallery-stage,
       .sim-box,
       .bottom-split,
-      .license-showcase {
+      .license-showcase,
+      .dual-mode-grid {
         grid-template-columns: 1fr;
       }
       .license-left {
@@ -1575,8 +1644,8 @@
             <div class="window-dots"><i></i><i></i><i></i></div>
             <span>Mahmoud Barcode Studio PRO — v16.3 (.NET 10 x64)</span>
           </div>
-          <div class="window-img-wrap" data-lightbox="assets/screen-designer.jpg?v=16">
-            <img src="assets/screen-designer.jpg?v=16" alt="Mahmoud Barcode Studio PRO v16.3 Label Designer" />
+          <div class="window-img-wrap" data-lightbox="assets/screen-designer.jpg?v=163">
+            <img src="assets/screen-designer.jpg?v=163" alt="Mahmoud Barcode Studio PRO v16.3 Label Designer" />
             <span class="zoom-hint" data-i18n="zoom_hint">اضغط لتكبير الصورة</span>
           </div>
         </div>
@@ -1588,25 +1657,27 @@
       <div class="container">
         <div class="section-head">
           <div class="section-kicker" data-i18n="sec_screens_kicker">جولة داخل الإصدار v16.3 (.NET 10 LTS)</div>
-          <h2 data-i18n="sec_screens_title">واجهات عربية وإنجليزية نظيفة بدعم الوضع الليلي والطباعة من الجوال</h2>
-          <p data-i18n="sec_screens_desc">تصفّح الشاشات الرئيسية للبرنامج واضغط على أي صورة لعرضها بالحجم الكامل.</p>
+          <h2 data-i18n="sec_screens_title">واجهات عربية وإنجليزية نظيفة + بوابة المتصفح والجوال + طابور الطباعة</h2>
+          <p data-i18n="sec_screens_desc">تصفّح 6 شاشات رئيسية محدّثة للبرنامج واضغط على أي صورة لعرضها بالحجم الكامل.</p>
         </div>
 
         <div class="gallery-tabs" role="tablist">
           <button type="button" class="tab-btn active" data-tab="designer" role="tab" aria-selected="true" data-i18n="tab_1">1. مصمم ملصقات المنتجات</button>
-          <button type="button" class="tab-btn" data-tab="darkmode" role="tab" aria-selected="false" data-i18n="tab_2">2. الوضع الليلي Dark Mode</button>
-          <button type="button" class="tab-btn" data-tab="note" role="tab" aria-selected="false" data-i18n="tab_3">3. ملصق الملاحظات الحر (F3)</button>
-          <button type="button" class="tab-btn" data-tab="network" role="tab" aria-selected="false" data-i18n="tab_4">4. الدول والضريبة + الشبكة والجوال</button>
+          <button type="button" class="tab-btn" data-tab="mobile" role="tab" aria-selected="false" data-i18n="tab_5">2. بوابة المتصفح والجوال (جديد)</button>
+          <button type="button" class="tab-btn" data-tab="batch" role="tab" aria-selected="false" data-i18n="tab_6">3. طابور الطباعة و Excel/CSV</button>
+          <button type="button" class="tab-btn" data-tab="darkmode" role="tab" aria-selected="false" data-i18n="tab_2">4. الوضع الليلي Dark Mode</button>
+          <button type="button" class="tab-btn" data-tab="note" role="tab" aria-selected="false" data-i18n="tab_3">5. ملصق الملاحظات الحر (F3)</button>
+          <button type="button" class="tab-btn" data-tab="network" role="tab" aria-selected="false" data-i18n="tab_4">6. الدول والضريبة + السيرفر</button>
         </div>
 
         <div class="gallery-stage">
           <div class="window-frame">
             <div class="window-chrome">
               <div class="window-dots"><i></i><i></i><i></i></div>
-              <span id="gallery-win-title">Label Designer — 50×30 mm · CODE128 · .NET 10</span>
+              <span id="gallery-win-title">Label Designer — 50×30 mm · CODE128 · v16.3 (.NET 10)</span>
             </div>
-            <div class="window-img-wrap" id="gallery-img-wrap" data-lightbox="assets/screen-designer.jpg?v=16">
-              <img id="gallery-main-img" src="assets/screen-designer.jpg?v=16" alt="Mahmoud Barcode Studio PRO v16.3" />
+            <div class="window-img-wrap" id="gallery-img-wrap" data-lightbox="assets/screen-designer.jpg?v=163">
+              <img id="gallery-main-img" src="assets/screen-designer.jpg?v=163" alt="Mahmoud Barcode Studio PRO v16.3" />
               <span class="zoom-hint" data-i18n="zoom_hint">اضغط لتكبير الصورة</span>
             </div>
           </div>
@@ -1753,34 +1824,53 @@
       </div>
     </section>
 
-    <!-- NETWORK & MOBILE WI-FI PORTAL EXPLAINER -->
+    <!-- NETWORK & DUAL-MODE PRINTING EXPLAINER -->
     <section id="network" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker" data-i18n="sec_net_kicker">ميزة حصرية — اطبع من أي جهاز في المحل عبر المتصفح فقط (بدون تثبيت برنامج!)</div>
-          <h2 data-i18n="sec_net_title">طابعتك متصلة بجهاز واحد؟ اطبع عليها من أي كمبيوتر أو جوال بدون برنامج!</h2>
-          <p data-i18n="sec_net_desc">لا تحتاج لتوصيل طابعة بكل جهاز ولا حتى لتثبيت البرنامج على الأجهزة الفرعية! فقط افتح رابط الجهاز الرئيسي من متصفح أي كمبيوتر أو لابتوب أو جوال متصل على نفس شبكة المحل (Wi-Fi / LAN)، واطبع ملصقات الباركود والملاحظات فوراً وكأن الطابعة موصولة بجهازك مباشرة.</p>
+          <div class="section-kicker" data-i18n="sec_net_kicker">ميزة تجارية حصرية — طابعة واحدة تخدم المحل بالكامل بطريقتين!</div>
+          <h2 data-i18n="sec_net_title">اطبع من أي جوال أو لابتوب أو كمبيوتر عبر المتصفح — أو اربط بين برنامجين بكامل خصائص PRO</h2>
+          <p data-i18n="sec_net_desc">طابعتك الحرارية موصولة بجهاز واحد فقط؟ وفّر تكلفة شراء طابعات إضافية واختر الطريقة الأنسب لكل موظف على نفس شبكة المحل (Wi-Fi / LAN): اطبع فوراً من المتصفح بدون تثبيت أي برنامج، أو شغّل البرنامج على جهاز ثانٍ وتمتّع بجميع خصائص PRO الكاملة وكأن الطابعة موصولة بجهازك مباشرة!</p>
         </div>
 
-        <div class="net-flow">
-          <div class="net-node server">
-            <span class="net-tag" data-i18n="net_srv_tag">الجهاز الرئيسي — السيرفر (Server)</span>
-            <h3 data-i18n="net_srv_title">الوحيد المتصل عليه الطابعة والمثبّت عليه البرنامج</h3>
-            <p data-i18n-html="net_srv_desc">افتح <strong>الإعدادات والطابعة</strong> ← فعّل وضع <strong>سيرفر</strong> واضغط حفظ. سيظهر لك فوراً <strong>رابط الشبكة المحلية ورمز QR</strong> جاهز للفتح من أي جهاز آخر، ويعمل البرنامج بهدوء بجانب الساعة.</p>
-            <span class="mono-pill">http://192.168.1.10:9191/</span>
+        <!-- NEW VISUAL ARCHITECTURE DIAGRAM -->
+        <div class="window-frame net-visual-frame">
+          <div class="window-chrome">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>Dual-Mode LAN &amp; Wi-Fi Printing — Browser Portal + Full PRO Client Sync (v16.3)</span>
+          </div>
+          <div class="window-img-wrap" data-lightbox="assets/screen-network-dual.jpg?v=163">
+            <img src="assets/screen-network-dual.jpg?v=163" alt="Mahmoud Barcode Studio PRO v16.3 Dual-Mode Network Printing" />
+            <span class="zoom-hint" data-i18n="zoom_hint">اضغط لتكبير الصورة</span>
+          </div>
+        </div>
+
+        <!-- TWO PERSUASIVE MODES COMPARISON -->
+        <div class="dual-mode-grid">
+          <div class="dual-card browser-mode">
+            <span class="dual-badge" data-i18n="dm1_badge">🌐 الطريقة الأولى · عبر المتصفح فقط (بدون برنامج)</span>
+            <h3 data-i18n="dm1_title">اطبع من أي جوال أو لابتوب أو كمبيوتر بفتح الرابط فقط!</h3>
+            <p data-i18n-html="dm1_desc">الحل الأسرع لأي جهاز فرعي متصل على نفس شبكة المحل — <strong>بدون تثبيت أي برنامج، بدون تعريف طابعة، وبدون كابل USB</strong>! فقط افتح رابط السيرفر في المتصفح (أو امسح <strong>رمز الـ QR</strong> بالجوال) وابدأ الطباعة فوراً.</p>
+            <ul class="check-list">
+              <li data-i18n="dm1_b1">يعمل على أي آيفون، أندرويد، تابلت، لابتوب، أو كمبيوتر مكتبي من المتصفح مباشرة</li>
+              <li data-i18n="dm1_b2">واجهة عربي/إنجليزي فورية + تنظيف الحقول بضغطة واحدة أو تلقائياً بعد الطباعة</li>
+              <li data-i18n="dm1_b3">8 اختصارات جاهزة للملصق الحر + حفظ اختصاراتك الخاصة + بحث في مكتبة المنتجات</li>
+              <li data-i18n="dm1_b4">محمي برمز أمان (PIN) ويعمل أوفلاين 100% داخل شبكة المحل المحلية</li>
+            </ul>
+            <div><span class="mono-pill">http://192.168.1.10:9191/</span></div>
           </div>
 
-          <div class="net-bridge">
-            <span class="net-arrow">⇄</span>
-            <span data-i18n-html="net_mid_1">شبكة المحل<br />Wi-Fi / LAN</span>
-            <span style="font-size:0.75rem; color:var(--emerald-ink);" data-i18n="net_mid_2">رابط متصفح + QR + PIN</span>
-          </div>
-
-          <div class="net-node client">
-            <span class="net-tag" data-i18n="net_cli_tag">أي جهاز فرعي على الشبكة (كمبيوتر / لابتوب / جوال)</span>
-            <h3 data-i18n="net_cli_title">افتح الرابط فقط واطبع فوراً — بدون برنامج أو طابعة!</h3>
-            <p data-i18n-html="net_cli_desc">لا يلزم تثبيت البرنامج ولا تعريف الطابعة ولا توصيلها بالجهاز الفرعي! فقط <strong>افتح الرابط في المتصفح</strong> من أي كمبيوتر متصل بالشبكة (أو امسح <strong>رمز الـ QR</strong> من الجوال) واطبع منتجاتك وملاحظاتك مباشرة على طابعة الجهاز الرئيسي.</p>
-            <span class="mono-pill" data-i18n="net_cli_pill">من المتصفح فقط · بدون تثبيت برنامج أو توصيل طابعة</span>
+          <div class="dual-card pro-mode">
+            <span class="dual-badge" data-i18n="dm2_badge">💻 الطريقة الثانية · الربط بين برنامجين (كامل خصائص PRO)</span>
+            <h3 data-i18n="dm2_title">اربط جهازين أو أكثر بالبرنامج وتمتّع بـ 100% من الخصائص الكاملة!</h3>
+            <p data-i18n-html="dm2_desc">مثالية لكاشير ثانٍ أو موظف المستودع والتسعير: افتح <strong>Mahmoud Barcode Studio PRO</strong> على الجهاز الفرعي واضغط <strong>بحث تلقائي</strong> — ليتصل بالسيرفر في ثانية وتتمتع بكامل قوة البرنامج بينما تطبع كل الملصقات مباشرة على طابعة الجهاز الرئيسي!</p>
+            <ul class="check-list">
+              <li data-i18n="dm2_b1">كامل خصائص التصميم بالمليمتر، قوالب الرفوف (60×40 و 80×40)، والوضع الليلي</li>
+              <li data-i18n="dm2_b2">دعم قارئ الباركود USB للطباعة الفورية + استيراد Excel/CSV وطابور الطباعة المجمّعة</li>
+              <li data-i18n="dm2_b3">مزامنة فورية لمكتبة المنتجات، الشعار، العملة، ونسبة الضريبة بضغطة زر من السيرفر</li>
+              <li data-i18n="dm2_b4">ترخيصك الواحد من Microsoft Store يغطي حتى 10 أجهزة ويندوز بدون أي تكلفة إضافية!</li>
+            </ul>
+            <div><span class="mono-pill" data-i18n="dm2_pill">بحث تلقائي في الشبكة + مزامنة كاملة + طباعة صامتة F5</span></div>
           </div>
         </div>
 
@@ -1987,12 +2077,14 @@
         stat_signed: 'Verified on Microsoft Store',
         zoom_hint: 'Click to enlarge',
         sec_screens_kicker: 'INSIDE RELEASE v16.3 (.NET 10 LTS)',
-        sec_screens_title: 'Clean Arabic & English UI with Live Dark Mode & Mobile Printing',
-        sec_screens_desc: 'Explore the main screens of the app and click any screenshot to view it full-size.',
+        sec_screens_title: 'Clean Arabic & English UI + Browser/Mobile Portal + Batch Queue',
+        sec_screens_desc: 'Explore 6 updated screens of the app and click any screenshot to view it full-size.',
         tab_1: '1. Product Label Designer',
-        tab_2: '2. Live Dark Mode',
-        tab_3: '3. Free Note Sticker (F3)',
-        tab_4: '4. Countries, Auto-VAT & Network QR',
+        tab_5: '2. Browser & Mobile Portal (New)',
+        tab_6: '3. Batch Queue & Excel/CSV',
+        tab_2: '4. Live Dark Mode',
+        tab_3: '5. Free Note Sticker (F3)',
+        tab_4: '6. Countries, Auto-VAT & Server',
         sec_sim_kicker: 'LIVE INTERACTIVE PREVIEW',
         sec_sim_title: 'Test Your Thermal Label Before You Buy',
         sim_tab_prod: 'Product Label (Barcode)',
@@ -2020,15 +2112,22 @@
         f5_t: 'USB Scanner & Batch CSV Queue',
         f5_d: 'Scan any barcode with a USB scanner for instant Scan-to-Print, or import Excel/CSV sheets with quantities directly into the print queue in one click.',
         f6_t: '1-Click Full Backup & Atomic Saves',
-        sec_net_kicker: 'EXCLUSIVE FEATURE · PRINT FROM ANY PC OR PHONE VIA BROWSER ONLY (ZERO INSTALL!)',
-        sec_net_title: 'Printer Plugged Into One PC? Print From Any Computer or Phone Without Installing the App!',
-        sec_net_desc: 'No need to buy extra printers or install software on secondary computers! Just open the main PC’s local link in any web browser on a networked computer, laptop, or smartphone (Wi-Fi / LAN) and print barcodes & notes immediately as if the printer were plugged directly into your device.',
-        net_srv_tag: 'Main PC — Print Server',
-        net_srv_title: 'The Only PC Connected to the Printer with the App Installed',
-        net_mid_2: 'Browser Link + QR + PIN',
-        net_cli_tag: 'Any Secondary Device on the Network (PC / Laptop / Phone)',
-        net_cli_title: 'Open the Link & Print Instantly — No App or Printer Needed!',
-        net_cli_pill: 'Browser Only · Zero App Install & Zero Printer Drivers',
+        sec_net_kicker: 'EXCLUSIVE BUSINESS FEATURE · ONE PRINTER SERVES YOUR ENTIRE SHOP TWO WAYS!',
+        sec_net_title: 'Print From Any Phone, Laptop, or PC via Browser — Or Link Two PRO Apps for 100% Full Features',
+        sec_net_desc: 'Only one thermal printer in your shop? Skip buying extra printers and pick the best workflow for every employee on the same local Wi-Fi/LAN: print instantly from any web browser with zero installation, or run the full PRO app on a second PC and unlock every single studio feature while printing straight to the main PC’s printer!',
+        dm1_badge: '🌐 Option 1 · Browser Only (Zero App Install)',
+        dm1_title: 'Print From Any Phone, Laptop, or PC Just by Opening the Link!',
+        dm1_b1: 'Works directly in the browser on any iPhone, Android, tablet, laptop, or desktop PC',
+        dm1_b2: 'Instant Arabic/English UI + 1-tap field clearing & optional Auto-Clear after print',
+        dm1_b3: '8 built-in Free-Note shortcuts + custom saved shortcuts + live server catalog search',
+        dm1_b4: 'Protected by optional Security PIN and works 100% offline on your shop Wi-Fi/LAN',
+        dm2_badge: '💻 Option 2 · Dual PRO Apps (100% Full Studio Features)',
+        dm2_title: 'Link Two or More PCs With the Full App & Enjoy Every PRO Feature!',
+        dm2_b1: 'Full millimeter label designer, shelf templates (60×40 & 80×40), and live Dark Mode',
+        dm2_b2: 'USB barcode scanner Scan-to-Print + Excel/CSV batch import & multi-item Print Queue',
+        dm2_b3: '1-click live sync of product catalog, store logo, currency & VAT rate from the server',
+        dm2_b4: 'Your single Microsoft Store license covers up to 10 Windows PCs at zero extra cost!',
+        dm2_pill: 'Auto-Discover on LAN + Full Sync + Silent F5 Print',
         mv_title: 'Zero-Install Browser Print Portal (Secondary PCs & Phones)',
         mv_badge: 'NEW IN v16.3',
         mv1_t: 'Instant Arabic & English',
@@ -2088,9 +2187,8 @@
         f3_d: 'Replaces external label tools for customer phone numbers, expiry dates, or warehouse cartons — with <strong>Saved Custom Presets</strong>, quick expiry chips up to +2 Years, and auto-fit text.',
         f4_d: 'Pick from 27 Arab &amp; International countries to <strong>auto-set Currency &amp; VAT %</strong> (Saudi <code>15%</code>, Egypt <code>14%</code>, UAE <code>5%</code>, Kuwait <code>0%</code>, UK/Turkey <code>20%</code>...), plus multi-column rolls &amp; Calibration Grid.',
         f6_d: 'Atomic file saving prevents corruption, plus 1-click full backup &amp; restore (<code>.mbbackup</code>) for all settings, products, templates, and store logo.',
-        net_srv_desc: 'Open <strong>Settings &amp; Printer</strong> → enable <strong>Server Mode</strong> and click Save. Your <strong>local network link and QR code</strong> appear immediately while the app runs quietly in the System Tray.',
-        net_mid_1: 'Shop Network<br />Wi-Fi / LAN',
-        net_cli_desc: 'No software installation, no printer drivers, and no USB cable needed on the secondary device! Simply <strong>open the link in any web browser</strong> on a networked computer (or scan the <strong>QR code</strong> from a phone) to print straight to the main PC’s thermal printer.',
+        dm1_desc: 'The fastest way for any device on your shop network — <strong>zero software install, zero printer drivers, and no USB cable</strong>! Simply open the server link in any browser (or scan the <strong>QR code</strong> on a phone) and print right away.',
+        dm2_desc: 'Ideal for a second cashier desk, warehouse PC, or pricing station: open <strong>Mahmoud Barcode Studio PRO</strong> on the second PC and click <strong>Auto-Find Server</strong> — connect in one second and use 100% of PRO tools while every label prints on the main PC’s printer!',
         sec_dl_desc: 'Purchase directly on the official <strong>Microsoft Store</strong> with Microsoft digital code signing, zero in-app purchases or subscriptions, 100% offline operation, and free lifetime updates.',
         store_trust_note: '🛡️ 100% Official <strong>Microsoft Store</strong> purchase, digital signing &amp; delivery — linked to your Microsoft Account and works offline on your PCs. Support: <a href="mailto:b0-8@hotmail.com">b0-8@hotmail.com</a>',
         sc_k1: '<kbd>F5</kbd> or <kbd>Ctrl+P</kbd>',
@@ -2100,13 +2198,13 @@
         footer_brand: '<strong>Mahmoud Barcode Studio PRO v16.3 (.NET 10 LTS x64)</strong> — Thermal Barcode &amp; Note Printing Studio for Windows'
       };
 
-      // 1. Screenshot Gallery Tabs (Bilingual)
+      // 1. Screenshot Gallery Tabs (Bilingual — 6 Updated Screens)
       var screens = {
         designer: {
-          img: 'assets/screen-designer.jpg?v=16',
-          winTitle: 'Label Designer — 50×30 mm · CODE128 · .NET 10',
+          img: 'assets/screen-designer.jpg?v=163',
+          winTitle: 'Label Designer — 50×30 mm · CODE128 · v16.3 (.NET 10)',
           ar: {
-            title: 'مصمم ملصقات المنتجات والمعاينة الحية',
+            title: 'مصمم ملصقات المنتجات والمعاينة الحية (v16.3)',
             desc: 'تحكم كامل بالمليمتر في كل عنصر على الملصق: اسم المتجر واللوجو الحراري، اسم المنتج، نوع الباركود أو QR، السعر والخصم مع حساب نسبة الخصم تلقائيًا (-25%) وحاسبة ضريبة +15%، وقوالب الرفوف 60×40 و 80×40.',
             bullets: [
               'مقاسات جاهزة بضغطة زر (50×30، 40×20، وقوالب الرفوف 60×40 و 80×40)',
@@ -2116,7 +2214,7 @@
             ]
           },
           en: {
-            title: 'Product Label Designer & Live Thermal Preview',
+            title: 'Product Label Designer & Live Thermal Preview (v16.3)',
             desc: 'Millimeter-precise control over every label element: store name & crisp thermal logo, product title, Barcode or QR code, pricing with automatic discount badge (-25%) & +15% VAT helper, plus 60×40 and 80×40 shelf templates.',
             bullets: [
               '1-click preset sizes (50×30, 40×20, and 60×40 / 80×40 Shelf Edge labels)',
@@ -2126,8 +2224,56 @@
             ]
           }
         },
+        mobile: {
+          img: 'assets/screen-mobile-portal.jpg?v=163',
+          winTitle: 'Browser & Mobile Wi-Fi Print Portal — AR/EN · v16.3',
+          ar: {
+            title: 'بوابة الطباعة عبر المتصفح والجوال (عربي + إنجليزي · جديد v16.3)',
+            desc: 'افتح رابط السيرفر من أي جوال أو لابتوب أو كمبيوتر فرعي بدون تثبيت أي برنامج! واجهة عربي/إنجليزي سريعة مع تنظيف فوري لكل خانة أو تلقائياً بعد الطباعة، و8 اختصارات جاهزة للملصق الحر مع حفظ اختصاراتك الخاصة.',
+            bullets: [
+              'تبديل فوري بين العربية والإنجليزية (RTL / LTR) مباشرة داخل المتصفح',
+              'زر × داخل كل خانة + زر تنظيف الكل + تنظيف تلقائي بعد كل طباعة',
+              '8 اختصارات جاهزة للملصق الحر + إضافات (+6 شهور / +سنة / مدفوع) + حفظ اختصاراتك',
+              'بحث مباشر في مكتبة منتجات الكمبيوتر وتوليد باركود جديد بلمسة واحدة'
+            ]
+          },
+          en: {
+            title: 'Browser & Mobile Wi-Fi Print Portal (AR/EN · New in v16.3)',
+            desc: 'Open the server URL from any phone, laptop, or secondary PC with zero software installation! Features instant AR/EN language toggle, 1-tap & auto-clear fields, 8 built-in Free-Note shortcuts, and custom saved shortcuts.',
+            bullets: [
+              'Instant Arabic & English UI toggle (RTL / LTR) right inside the browser',
+              'Inline × clear button per input + Clear All button + Auto-Clear after print',
+              '8 built-in Free-Note templates + quick chips (+6M / +1Y / PAID) + custom shortcuts',
+              'Live PC product catalog search and 1-tap random barcode generator'
+            ]
+          }
+        },
+        batch: {
+          img: 'assets/screen-batch.jpg?v=163',
+          winTitle: 'Batch Print Queue & Server Catalog Sync — v16.3 (.NET 10)',
+          ar: {
+            title: 'طابور الطباعة المجمّعة واستيراد Excel / CSV + المزامنة الشبكية',
+            desc: 'مثالي للجرد والمستودعات وفواتير المشتريات الجديدة: استورد ملف Excel أو CSV بعمود الكمية دفعة واحدة، أو زامن المنتجات من السيرفر بضغطة زر واطبع عشرات الملصقات بترتيب دقيق على الطابعة المحلية أو الشبكية.',
+            bullets: [
+              'استيراد فوري لملفات Excel / CSV مع عدد النسخ لكل صنف تلقائياً',
+              'مزامنة كاملة لمكتبة المنتجات والشعار والضريبة عند الربط بين برنامجين',
+              'طباعة طابور كامل بعشرات المنتجات بضغطة زر واحدة بدون نوافذ مزعجة',
+              'تنظيف الطابور وبحث فوري داخل الأصناف الجاهزة للطباعة'
+            ]
+          },
+          en: {
+            title: 'Batch Print Queue, Excel/CSV Import & LAN Sync (v16.3)',
+            desc: 'Built for stock arrivals and warehouse batches: import Excel/CSV sheets with per-item quantities in one click, or sync your catalog from the Server PC and print dozens of labels silently over USB or LAN.',
+            bullets: [
+              '1-click Excel / CSV import automatically reading product quantities',
+              'Full catalog, logo & VAT synchronization when linking two PRO apps',
+              'Silent batch printing of entire product queues with zero dialog popups',
+              'Instant search filter and 1-click queue clearing'
+            ]
+          }
+        },
         darkmode: {
-          img: 'assets/screen-darkmode.jpg?v=16',
+          img: 'assets/screen-darkmode.jpg?v=163',
           winTitle: 'Dark Mode — .NET 10 LTS x64 · PerMonitorV2 High-DPI',
           ar: {
             title: 'الوضع الليلي والنهاري الكامل والفوري (v16.3)',
@@ -2151,13 +2297,13 @@
           }
         },
         note: {
-          img: 'assets/screen-note.jpg?v=16',
+          img: 'assets/screen-note.jpg?v=163',
           winTitle: 'Free Note Sticker (F3) — Saved Presets & QR',
           ar: {
             title: 'تبويب ملصق الملاحظات الحر (F3) + قوالبك المحفوظة',
             desc: 'صُمم خصيصًا للاستعمالات اليومية خارج طباعة المنتجات: تسجيل اسم عميل ورقم جوال، كتابة رقم صنف وتاريخ انتهاء، أو بطاقة كرتون مستودع — مع إمكانية حفظ قوالبك المخصصة ومزامنتها تلقائياً مع الجوال.',
             bullets: [
-              'حفظ واستدعاء قوالبك المخصصة ومزامنتها تلقائياً مع بوابة الجوال Wi-Fi',
+              'حفظ واستدعاء قوالبك المخصصة ومزامنتها تلقائياً مع بوابة المتصفح والجوال',
               'أزرار إدراج سريع لتاريخ اليوم وتواريخ الانتهاء (+3 شهور / +6 شهور / +سنة / +سنتين)',
               'طباعة نص حر فقط أو إضافة باركود / QR اختياري أسفل الملاحظة',
               'تقليص تلقائي للخط بدون قص أي حرف + تاريخ ووقت تلقائي'
@@ -2167,7 +2313,7 @@
             title: 'Free Note Sticker Tab (F3) + Custom Saved Presets',
             desc: 'Built for everyday labels beyond retail products: customer name & phone reservations, item expiry reminders, or warehouse carton tags — with custom saved presets synced automatically to your phone.',
             bullets: [
-              'Save & recall your own custom note presets (synced automatically to Mobile Wi-Fi)',
+              'Save & recall your own custom note presets (synced automatically to Browser/Mobile)',
               'Quick date buttons for Today and Expiry (+3M / +6M / +1Y / +2Y)',
               'Print pure multi-line text or embed an optional Barcode / QR code',
               'Auto-shrinking font fitting so text is never clipped + auto timestamp'
@@ -2175,25 +2321,25 @@
           }
         },
         network: {
-          img: 'assets/screen-network.jpg?v=16',
-          winTitle: 'Countries & Auto-VAT (27) + Network Link & Mobile QR v16.3',
+          img: 'assets/screen-network.jpg?v=163',
+          winTitle: 'Countries & Auto-VAT (27) + Network Server & QR v16.3',
           ar: {
-            title: 'الدول والعملات والضريبة التلقائية + الشبكة وبوابة الجوال v16.3',
-            desc: 'اختر دولتك من 27 دولة عربية وعالمية ليُضبط البرنامج العملة ونسبة ضريبة القيمة المضافة تلقائيًا (السعودية 15%، مصر 14%، الإمارات 5%، الكويت 0%...)، مع بوابة طباعة جوال عربي/إنجليزي بالـ QR وتنظيف فوري واختصارات للملصق الحر.',
+            title: 'الدول والعملات والضريبة التلقائية + إعدادات السيرفر ورمز QR',
+            desc: 'اختر دولتك من 27 دولة عربية وعالمية ليُضبط البرنامج العملة ونسبة ضريبة القيمة المضافة تلقائيًا (السعودية 15%، مصر 14%، الإمارات 5%، الكويت 0%...)، وفعّل السيرفر بضغطة زر لمشاركة الطابعة عبر المتصفح أو مع برنامج ثانٍ.',
             bullets: [
               '27 دولة عربية وعالمية بالعملة ونسبة الضريبة التلقائية + خيار نسبة مخصصة',
-              'بوابة جوال عربي/إنجليزي عبر QR مع تنظيف فوري/تلقائي و8 اختصارات للملصق الحر',
-              'بحث تلقائي عن السيرفر من الكمبيوتر الثاني ومزامنة المنتجات والقوالب والشعار',
+              'توليد رابط الشبكة ورمز QR فوري للطباعة من أي متصفح أو جوال بدون برنامج',
+              'بحث تلقائي عن السيرفر للربط بين برنامجين ومزامنة المنتجات والشعار والضريبة',
               'ورقة معايرة إزاحة احترافية (Calibration Grid) + نسخ احتياطي كامل (.mbbackup)'
             ]
           },
           en: {
-            title: '27 Countries Auto-Currency & VAT + Network & Mobile QR v16.3',
-            desc: 'Pick from 27 Arab & International countries to automatically apply currency and VAT rate (Saudi 15%, Egypt 14%, UAE 5%, Kuwait 0%, UK/Turkey 20%...), plus the upgraded bilingual AR/EN Mobile Wi-Fi Print Portal.',
+            title: '27 Countries Auto-Currency & VAT + Server & QR Setup',
+            desc: 'Pick from 27 Arab & International countries to automatically apply currency and VAT rate (Saudi 15%, Egypt 14%, UAE 5%, Kuwait 0%, UK/Turkey 20%...), and turn on Server Mode in one click for browser or dual-app printing.',
             bullets: [
               '27 curated Arab & International countries with auto-currency & auto-VAT %',
-              'Bilingual AR/EN Mobile Wi-Fi Portal via QR with 1-tap Clear & 8 Free-Note shortcuts',
-              '1-click Auto-Find Server from client PCs + instant catalog, preset & logo sync',
+              'Instant local network URL & QR code for zero-install browser/mobile printing',
+              '1-click Auto-Find Server to link two PRO apps with full catalog & VAT sync',
               'Calibration Grid alignment test print + 1-click full backup (.mbbackup)'
             ]
           }
