@@ -1257,6 +1257,86 @@
       text-decoration: underline;
     }
 
+    /* ---------------- UPCOMING ROADMAP ---------------- */
+    .roadmap-box {
+      max-width: 980px;
+      margin: 26px auto 0;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: var(--shadow-md);
+    }
+
+    .roadmap-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .roadmap-head h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .roadmap-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      color: #6ee7b7;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .rm-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .rm-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18);
+      color: #7dd3fc;
+      margin-bottom: 8px;
+      font-family: var(--font-mono);
+    }
+
+    .rm-card h4 {
+      margin: 0 0 6px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .rm-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+    }
+
     /* ---------------- SHORTCUTS & FAQ ---------------- */
     .bottom-split {
       display: grid;
@@ -1454,7 +1534,8 @@
       .sim-box,
       .bottom-split,
       .license-showcase,
-      .dual-mode-grid {
+      .dual-mode-grid,
+      .roadmap-grid {
         grid-template-columns: 1fr;
       }
       .license-left {
@@ -1949,6 +2030,31 @@
           </div>
         </div>
 
+        <!-- UPCOMING FUTURE FEATURES ROADMAP -->
+        <div class="roadmap-box">
+          <div class="roadmap-head">
+            <h3 data-i18n="rm_title">🚀 الميزات المستقبلية القادمة (تحديثات مجانية لمالكي الترخيص مدى الحياة)</h3>
+            <span class="roadmap-badge" data-i18n="rm_badge">قريباً — ROADMAP</span>
+          </div>
+          <div class="roadmap-grid">
+            <div class="rm-card">
+              <span class="rm-tag" data-i18n="rm1_tag">CLOUD REMOTE PRINT</span>
+              <h4 data-i18n="rm1_t">🌍 الطباعة من خارج شبكة العمل (من أي مكان)</h4>
+              <p data-i18n="rm1_d">رابط HTTPS مشفّر وآمن محمي بـ PIN يتيح لك فتح بوابة الطباعة من البيت أو من فرع آخر والطباعة مباشرة على طابعة المحل عبر الإنترنت بدون إعدادات راوتر معقدة.</p>
+            </div>
+            <div class="rm-card">
+              <span class="rm-tag" data-i18n="rm2_tag">MULTI-PRINTER</span>
+              <h4 data-i18n="rm2_t">🏢 التبديل بين عدة طابعات من الجوال</h4>
+              <p data-i18n="rm2_d">اختيار الطابعة المستهدفة مباشرة من المتصفح أو الجوال (طابعة المنتجات / طابعة الرفوف / طابعة الكراتين) في نفس المحل أو المستودع.</p>
+            </div>
+            <div class="rm-card">
+              <span class="rm-tag" data-i18n="rm3_tag">SMART TEMPLATES</span>
+              <h4 data-i18n="rm3_t">🎨 قوالب عروض وبطاقات متقدمة</h4>
+              <p data-i18n="rm3_d">تخصيص بصري أوسع لبطاقات الخصومات، ملصقات المكونات الغذائية، وتصدير دفعات الطباعة الجاهزة بضغطة زر.</p>
+            </div>
+          </div>
+        </div>
+
         <div class="store-trust-note" data-i18n-html="store_trust_note">
           🛡️ التثبيت والتوقيع الرقمي والدفع يتم رسمياً وبأمان 100% عبر <strong>Microsoft Store</strong> — يرتبط الترخيص بحساب Microsoft الخاص بك ويعمل أوفلاين على أجهزتك. للدعم والاستفسار: <a href="mailto:b0-8@hotmail.com">b0-8@hotmail.com</a>
         </div>
@@ -2155,6 +2261,17 @@
         inc_4: 'Free Note Sticker tab (F3) with custom saved templates & quick expiry buttons',
         inc_5: '27 countries auto-currency & VAT % + Live Dark/Light Mode + 4K High-DPI',
         inc_6: 'Batch Excel/CSV import with quantities + 300 DPI PNG export + full backup (.mbbackup)',
+        rm_title: '🚀 Upcoming Future Features (Free Updates for Lifetime Owners)',
+        rm_badge: 'COMING SOON · ROADMAP',
+        rm1_tag: 'CLOUD REMOTE PRINT',
+        rm1_t: '🌍 Remote Print Outside Your Shop Network (Anywhere)',
+        rm1_d: 'Encrypted HTTPS link protected with mandatory PIN so you can open the print portal from home or another branch and print straight to your shop printer over the internet — zero router port-forwarding needed.',
+        rm2_tag: 'MULTI-PRINTER',
+        rm2_t: '🏢 Switch Between Multiple Printers From Mobile',
+        rm2_d: 'Choose the target printer directly from your browser or phone (Product Printer / Shelf Printer / Carton Printer) in the same shop or warehouse.',
+        rm3_tag: 'SMART TEMPLATES',
+        rm3_t: '🎨 Advanced Promo & Retail Label Templates',
+        rm3_d: 'Richer visual customization for discount tags, ingredient/nutrition stickers, and 1-click ready-to-print label packs.',
         sec_faq_kicker: 'QUICK START GUIDE',
         sec_faq_title: 'Keyboard Shortcuts & Frequently Asked Questions',
         sc_col1: 'Shortcut',
