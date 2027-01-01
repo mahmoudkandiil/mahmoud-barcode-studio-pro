@@ -1,4 +1,4 @@
-# Mahmoud Barcode Studio PRO v16.3
+# Mahmoud Barcode Studio PRO v16.4
 
 Official website for **Mahmoud Barcode Studio PRO** — a commercial Windows 10/11 (`.NET 10 LTS`) desktop studio available as a one-time lifetime purchase on **Microsoft Store** for thermal barcode printing, QR codes, Free Note Stickers (`F3`), 27-country automatic currency & VAT, instant Dark/Light Mode, and a bilingual AR/EN LAN & Mobile Wi-Fi Print Portal.
 
